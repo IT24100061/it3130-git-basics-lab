@@ -16,3 +16,7 @@ git commit
 git log
 git remote
 git push
+
+## What I learned
+I learned how Git tracks file changes using the staging area and commits.
+I also learned how to connect a local repository to GitHub and push my work.
